@@ -1,3 +1,3 @@
-Привет это я студент 1 курса
+![это я ](https://pp.userapi.com/c837232/v837232439/a7bf/2jNcDgH4gjs.jpg)Привет это я студент 1 курса
 Лабораторная Енисейские окна
 https://sergeyrojkov.github.io/up/enisey/index.htm
